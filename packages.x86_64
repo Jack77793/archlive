@@ -131,6 +131,7 @@ fcitx5-chinese-addons
 firefox
 firefox-i18n-zh-cn
 git
+glibc-locales
 htop
 lightdm
 lightdm-gtk-greeter
